@@ -1,0 +1,6 @@
+venv/
+dataset/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+pneumonia_model_stage1.keras
